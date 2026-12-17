@@ -5,7 +5,7 @@
 - **Lớp: HNK25_CNTT2**
 - **Link repository:**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): ChatGPT**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://chatgpt.com/share/6b239694-2aac-83ec-8c8f-57539e098fb2
 
 ## 4.6. Đơn giặt rời hàng chờ
 
